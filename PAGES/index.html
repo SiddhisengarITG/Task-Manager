@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Main Page</title>
+  <link rel="stylesheet" href="../STYLE/index.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+  <!-- Page first Task Manager Vala -->
+  <div id="container">
+    <div class="first">
+      <h2>📃Task Manager</h2>
+      <p>Manage your tasks and notes with style.</p>
+    </div>
+    <div class="seccond">
+      <button id="btn1">Add Task</button>
+      <button id="btn2">View All Task</button>
+      <button id="btn3">Add Note</button>
+    </div>
+  </div>
+  <!-- Page second Add Task vala -->
+  <div id="AddPage">
+    <div class="addF">
+      <div>
+        <h2>Add Task</h2>
+      </div>
+      <div id="cancel1">
+        <i class="fa-solid fa-xmark"></i>
+      </div>
+    </div>
+    <div class="inputs">
+      <label>
+        <input type="text" id="title" placeholder="Task Title" />
+      </label>
+      <label>
+        <textarea name="discription" id="discription" rows="5" cols="63"
+          placeholder="Task Description(optional)"></textarea>
+      </label>
+      <label>
+        <input type="date" id="date" />
+      </label>
+      <div class="Priority">
+        <select id="FirstPriority">
+          <option value="🔴 High Priority">🔴 High Priority</option>
+          <option value="🟡 Medium Priority">🟡 Medium Priority</option>
+          <option value="🟢Low Priority">🟢Low Priority</option>
+        </select>
+      </div>
+
+      <button id="Addtask">Add Task</button>
+    </div>
+  </div>
+
+  <!-- Page Third -->
+  <div id="ViewTask">
+    <div class="addF">
+      <div>
+        <h2>Add Task</h2>
+      </div>
+      <div id="cancel2">
+        <i class="fa-solid fa-xmark"></i>
+      </div>
+    </div>
+    <div id="mydiv"></div>
+  </div>
+
+  <!-- Page Four -->
+  <div id="AddNote">
+    <div class="addF">
+      <div>
+        <h2>Add Task</h2>
+      </div>
+      <div id="cancel3">
+        <i class="fa-solid fa-xmark"></i>
+      </div>
+    </div>
+    <div class="note">
+      <textarea id="addNote" placeholder="Write a Note...." cols="65px" rows="3px">
+        </textarea>
+      <button id="AddNotebtn">Add Note</button>
+    </div>
+    <div id="addNotemyDiv"></div>
+  </div>
+  <script src="../JAVA/index.js"></script>
+</body>
+
+</html>
